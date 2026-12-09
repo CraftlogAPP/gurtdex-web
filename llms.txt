@@ -1,12 +1,12 @@
 # GurtDex
 
-> GurtDex ist eine App von Dexware. Software für die Auffanggurt-Prüfung: PSA gegen Absturz nach DGUV G 312-906 prüfen, Ablegereife je Seriennummer im Blick, Prüfbericht als PDF. Android-App bei Google Play, am iPhone im Browser. Gratis: Bis 2 PSA-Artikel; Pro 9,99 € im Monat oder 79,99 € im Jahr.
+> GurtDex ist eine App von Dexware. Software für die Auffanggurt-Prüfung: PSA gegen Absturz angelehnt an DGUV Regel 112-198 prüfen, Ablegereife je Seriennummer im Blick, Prüfbericht als PDF. Android-App bei Google Play, am iPhone im Browser. Gratis: Bis 2 PSA-Artikel; Pro 9,99 € im Monat oder 79,99 € im Jahr.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://gurtdex.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
 
 ## Was GurtDex macht
 
-- Prüfpunkte nach DGUV G 312-906: Zwölf Punkte, vom Gurtband und seinen Nähten bis zu Karabiner und Kennzeichnung. Je Punkt OK, Mangel oder nicht zutreffend; Mängel stufst du ein: beobachten, instand setzen lassen oder ablegereif.
+- Prüfpunkte angelehnt an DGUV Regel 112-198: Zwölf Punkte, vom Gurtband und seinen Nähten bis zu Karabiner und Kennzeichnung. Je Punkt OK, Mangel oder nicht zutreffend; Mängel stufst du ein: beobachten, instand setzen lassen oder ablegereif.
 - Ablegereife-Wächter: Typ, Seriennummer, Herstellungsdatum und die Gebrauchsdauer laut Hersteller hinterlegen, den Rest übernimmt GurtDex: Sechs Monate vor Ablauf erscheint ein Hinweis am Artikel, ablegereife Artikel färbt es rot.
 - Prüfbericht für Auftraggeber: Mit GPS-Stempel und Beweisfotos, in Pro mit deinem Firmenlogo, für BG, Versicherung oder den Auftraggeber auf der Baustelle. Abgeschlossene Prüfungen bleiben unberührt, ein Storno nur begründet.
 
@@ -37,6 +37,7 @@ Für Gerüstbau, Dachdecker, Zimmerer, Industriekletterer, SiFa und Bauhöfe.
 
 ## Was GurtDex nicht ist
 
+- Keine Behörden-App: GurtDex ist ein privates Produkt von Dexware und steht in keiner Verbindung zu DGUV, Berufsgenossenschaften, AUVA, Arbeitsinspektion, SUVA oder Behörden.
 - Kein Ersatz für die sachkundige Person: GurtDex unterstützt ausschließlich bei der Dokumentation und ersetzt keine fachliche Beurteilung. Es führt durch die Prüfung und hält sie fest; die Sachkunde bringt die prüfende Person mit.
 - Keine Rechtsberatung: Die Ratgeber von GurtDex geben die Vorschriften allgemein verständlich wieder und ersetzen keine Rechtsberatung.
 - Eine iPhone-App im App Store gibt es noch nicht; am iPhone und iPad läuft GurtDex im Browser (PSA gegen Absturz prüfen — mit Checkliste, Fotos und Unterschrift). QR-Scan, Erinnerungen und einige Extras gibt es vorerst nur in der Android-App.
