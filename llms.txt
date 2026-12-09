@@ -61,6 +61,10 @@ Für Gerüstbau, Dachdecker, Zimmerer, Industriekletterer, SiFa und Bauhöfe.
 - [Google Play](https://play.google.com/store/apps/details?id=com.gurtdex.app): Android-App
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
+## Gratis-Werkzeuge
+
+- [Auffanggurt-Prüfprotokoll gratis online ausfüllen](https://gurtdex.dexware.app/auffanggurt-pruefprotokoll-online.html): Prüfprotokoll für Auffanggurte und PSA gegen Absturz kostenlos online ausfüllen: 12 Prüfpunkte, Ampel bis ablegereif, als PDF. Ohne Konto.
+
 ## Ratgeber
 
 - [Auffanggurt-Prüfung dokumentieren: Prüfkarte & App](https://gurtdex.dexware.app/ratgeber-auffanggurt-pruefkarte.html): Was in die Prüfkarte eines Auffanggurts gehört (DGUV Regel 112-198), wer jährlich prüft, was in Österreich gilt und was eine Prüf-Software leisten sollte.
