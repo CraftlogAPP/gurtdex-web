@@ -255,6 +255,23 @@
     .pt-cta { background: var(--pa-w); border: 2px solid var(--pa); border-radius: 18px; padding: 26px 24px; margin: 34px 0 10px; }
     .pt-cta h2 { font-size: 22px; font-weight: 850; margin: 0 0 8px; }
     .pt-cta p { font-size: 15.5px; line-height: 1.6; color: var(--pi); margin: 0 0 16px; }
+    /* Regelwerke und offizielle Quellen (15.12.2026) */
+    .pt-quellen { margin: 30px 0 10px; }
+    .pt-quellen h2 { font-size: 20px; font-weight: 850; margin: 0 0 8px; }
+    .pt-quellen p { font-size: 14.5px; line-height: 1.55; color: var(--pm); margin: 0 0 12px; }
+    .pt-quellen ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .pt-quellen li { display: flex; gap: 12px; align-items: flex-start; margin: 0; padding: 11px 14px; border-radius: 12px; background: var(--pk); border: 1px solid var(--pr); font-size: 15px; line-height: 1.45; }
+    .pt-quellen li > span:last-child { min-width: 0; }
+    .pt-quellen a { color: var(--pa-t); font-weight: 650; text-decoration: underline; overflow-wrap: anywhere; }
+    .pt-quellen small { display: block; font-size: 12.5px; color: var(--pm); margin-top: 2px; }
+    .pt-cc { flex: none; display: inline-grid; place-items: center; min-width: 34px; height: 22px; margin-top: 1px; padding: 0 6px; border-radius: 6px;
+      font-size: 11.5px; font-weight: 800; letter-spacing: .05em; background: var(--pa-w); color: var(--pa-t); border: 1px solid var(--pa); }
+    .pt-quellen p.pt-q-norm { font-size: 13px; margin: 10px 0 0; }
+    .pt a.pt-q { color: var(--pa-t); text-decoration: underline; text-underline-offset: 2px; }
+    .pt-sheet a, .pt-sheet a.pt-q { color: #111; text-decoration: underline; }
+    /* Grundvorlage einiger Seiten nimmt der letzten Tabellenzeile den Rand (tr:last-child td) – im Protokoll nicht */
+    .pt-sheet tr:last-child td { border-bottom: 1px solid #777; }
+    a.head-norm { text-decoration: none; } a.head-norm:hover { text-decoration: underline; }
     .pt-hinweis { font-size: 13px; line-height: 1.55; color: var(--pm); margin: 26px 0 10px; padding-top: 16px; border-top: 1px solid var(--pr); }
     @media (max-width: 640px) {
       .pt-grid, .pt-grid.drei { grid-template-columns: 1fr; }
@@ -282,7 +299,7 @@
       .pt-sheet, .pt-sheet * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Auffanggurt-Prüfprotokoll online (GurtDex)","url":"https://gurtdex.dexware.app/auffanggurt-pruefprotokoll-online.html","description":"Prüfprotokoll für Auffanggurte und PSA gegen Absturz kostenlos online ausfüllen: 12 Prüfpunkte, Ampel bis ablegereif, als PDF. Ohne Konto.","applicationCategory":"BusinessApplication","operatingSystem":"Browser","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"datePublished":"2026-12-09","dateModified":"2026-12-09"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Auffanggurt-Prüfprotokoll online (GurtDex)","url":"https://gurtdex.dexware.app/auffanggurt-pruefprotokoll-online.html","description":"Prüfprotokoll für Auffanggurte und PSA gegen Absturz kostenlos online ausfüllen: 12 Prüfpunkte, Ampel bis ablegereif, als PDF. Ohne Konto.","applicationCategory":"BusinessApplication","operatingSystem":"Browser","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"datePublished":"2026-12-09","dateModified":"2026-12-15"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GurtDex","item":"https://gurtdex.dexware.app/"},{"@type":"ListItem","position":2,"name":"Ratgeber","item":"https://gurtdex.dexware.app/ratgeber-psaga-pruefung.html"},{"@type":"ListItem","position":3,"name":"Prüfprotokoll online","item":"https://gurtdex.dexware.app/auffanggurt-pruefprotokoll-online.html"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist das Prüfprotokoll für Auffanggurte wirklich kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Du brauchst kein Konto und keine Anmeldung, und es gibt keine Werbung. Du trägst deine Artikel ein und speicherst das Protokoll als PDF oder druckst es aus."}},{"@type":"Question","name":"Was muss im Prüfprotokoll eines Auffanggurts stehen?","acceptedAnswer":{"@type":"Answer","text":"Nach dem Muster in Anhang 3 der DGUV Regel 112-198 je Prüfung: Datum, Grund der Prüfung, festgestellte Schäden und Instandsetzungen, Name und Unterschrift der sachkundigen Person und das Datum der nächsten Überprüfung. Dazu einmalig je Artikel unter anderem Typ, Seriennummer, Hersteller und Herstellungsjahr. Mehr im Ratgeber Prüfkarte."}},{"@type":"Question","name":"Wie oft muss PSA gegen Absturz geprüft werden?","acceptedAnswer":{"@type":"Answer","text":"Vor jeder Benutzung durch Sichtprüfung der Benutzer. Für die Prüfung durch eine sachkundige Person gilt: Frist laut Gefährdungsbeurteilung; die DGUV Regel 112-198 nennt nach Bedarf, mindestens jedoch alle 12 Monate. In Österreich gilt § 14 PSA-V: mindestens jährlich, Ergebnis im Prüfbefund."}},{"@type":"Question","name":"Ersetzt das Werkzeug die Prüfung durch die sachkundige Person?","acceptedAnswer":{"@type":"Answer","text":"Nein. Prüfen und beurteilen muss eine sachkundige Person für PSA gegen Absturz; Ausbildung und Befähigungsnachweis beschreibt der DGUV Grundsatz 312-906. Manche Höhensicherungsgeräte darf nur der Hersteller oder eine von ihm geschulte Person warten. Das Werkzeug hält nur fest, was festgestellt wurde."}},{"@type":"Question","name":"Wo werden meine Einträge gespeichert?","acceptedAnswer":{"@type":"Answer","text":"Nur im Browser auf deinem Gerät, damit sie beim nächsten Besuch noch da sind. An uns oder an andere wird nichts übertragen. Auf einem anderen Gerät oder nach dem Löschen der Browserdaten sind die Einträge nicht mehr da. Speichere das Protokoll deshalb regelmäßig als PDF."}},{"@type":"Question","name":"Kann ich das Protokoll am Handy ausfüllen?","acceptedAnswer":{"@type":"Answer","text":"Ja, die Seite funktioniert am Handy, Tablet und PC. Für das PDF tippst du auf „Als PDF speichern“ und wählst im Druckfenster „Als PDF speichern“. Am iPhone geht das über das Druckfenster und dann „Teilen“."}},{"@type":"Question","name":"Was kann die GurtDex-App mehr?","acceptedAnswer":{"@type":"Answer","text":"GurtDex führt mit zwölf Punkten durch die Prüfung, stuft jeden Befund per Ampel ein und speichert jede Prüfung mit Fotos und GPS-Stempel je Seriennummer. Aus Herstellungsdatum und Gebrauchsdauer zeigt die App vor Ablauf einen Hinweis am Artikel, mit Pro erinnert sie an die Jahresprüfung. Zwei Artikel bleiben dauerhaft kostenlos, das PDF hat dann ein Wasserzeichen."}}]}</script>
 </head>
@@ -292,7 +309,7 @@
       <header>
         <a href="index.html" class="logo"><img src="assets/apps/gurtdex.webp" alt="GurtDex" width="40" height="40" /></a>
         <a href="index.html" class="brand">Gurt<b>Dex</b></a>
-        <span class="head-norm">DGUV R 112-198 · DGUV G 312-906 · EN 365</span>
+        <a class="head-norm" href="#quellen" title="Regelwerke und offizielle Quellen">DGUV R 112-198 · DGUV G 312-906 · EN 365</a>
       </header>
     </div>
   </div>
@@ -303,7 +320,7 @@
       <h1>Auffanggurt-Prüfprotokoll <span class="pt-hl">online ausfüllen</span> und als PDF speichern</h1>
       <p class="pt-lead">Artikel für Artikel die 12 Prüfpunkte abhaken, Mängel bis „ablegereif“ einstufen: Unten entsteht dein Prüfprotokoll für Auffanggurte, Verbindungsmittel und Höhensicherungsgeräte, das du als PDF speicherst oder druckst. Kostenlos und ohne Konto. Deine Einträge bleiben auf deinem Gerät.</p>
       <p class="pt-meta">Kostenlos · Ohne Anmeldung · Für Sachkundige, Gerüstbau, Dachdecker, Zimmerer und Bauhöfe</p>
-      <p class="pt-wichtig"><strong>Wichtig:</strong> Das Werkzeug hilft dir, das Ergebnis sauber festzuhalten. Die jährliche Prüfung macht eine <strong>sachkundige Person</strong> (DGUV Regel 112-198); das Protokoll ersetzt diese Prüfung nicht.</p>
+      <p class="pt-wichtig"><strong>Wichtig:</strong> Das Werkzeug hilft dir, das Ergebnis sauber festzuhalten. Die jährliche Prüfung macht eine <strong>sachkundige Person</strong> (<a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-regeln/1013/benutzung-von-persoenlichen-schutzausruestungen-gegen-absturz" target="_blank" rel="noopener">DGUV Regel 112-198</a>); das Protokoll ersetzt diese Prüfung nicht.</p>
 
       <section class="pt-tool" id="t-kopf" aria-labelledby="h-kopf">
         <h2 id="h-kopf"><span class="pt-nr">1</span>Betrieb und Standort</h2>
@@ -442,10 +459,10 @@
         <div class="pt-bar">
           <button class="pt-btn" type="button" id="a-pdf">Als PDF speichern / drucken</button>
           <button class="pt-btn leise" type="button" id="a-csv">Als Tabelle (CSV, Excel)</button>
-          <button class="pt-btn warn" type="button" id="a-leeren">Alle Einträge löschen</button>
+          <button class="pt-btn warn" type="button" id="a-leeren">Alles löschen</button>
         </div>
         <p class="pt-meld" id="a-meld" role="status" aria-live="polite"></p>
-        <p class="pt-speicher" id="a-speicher">Deine Einträge speichert nur dein Browser auf diesem Gerät. Es wird nichts an uns übertragen.</p>
+        <p class="pt-speicher" id="a-speicher">Deine Einträge speichert nur dein Browser auf diesem Gerät. Es wird nichts an uns übertragen. „Alles löschen“ entfernt Einträge, Kopfdaten und Namen wieder von diesem Gerät.</p>
       </div>
 
       <div class="pt-sheet" id="protokoll">
@@ -464,12 +481,12 @@
             <tr><td class="leer" colspan="8">Noch kein Artikel eingetragen. Prüf oben den ersten.</td></tr>
           </tbody>
         </table>
-        <p class="umfang"><b>Prüfumfang je Eintrag:</b> 12 Prüfpunkte, angelehnt an DGUV Regel 112-198, DGUV Grundsatz 312-906 und EN 365: 1&nbsp;Kennzeichnung &amp; Etikett · 2&nbsp;Ablegereife &amp; Gebrauchsdauer · 3&nbsp;Gurtband &amp; Bandmaterial · 4&nbsp;Nähte · 5&nbsp;Seil &amp; Kernmantel · 6&nbsp;Metallbeschläge · 7&nbsp;Karabiner &amp; Verbindungselemente · 8&nbsp;Falldämpfer &amp; Sturzindikator · 9&nbsp;Höhensicherungsgerät (HSG) · 10&nbsp;Einstell- &amp; Verschlusselemente · 11&nbsp;Kunststoffteile &amp; Helm · 12&nbsp;Herstellerinformation &amp; Historie. i.&nbsp;O. = in Ordnung.</p>
+        <p class="umfang"><b>Prüfumfang je Eintrag:</b> 12 Prüfpunkte, angelehnt an <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-regeln/1013/benutzung-von-persoenlichen-schutzausruestungen-gegen-absturz" target="_blank" rel="noopener">DGUV Regel 112-198</a>, <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-grundsaetze/33/grundlagen-zur-qualifizierung-von-personen-fuer-die-sachkundige-ueberpruefung-und-beurteilung-von-persoe" target="_blank" rel="noopener">DGUV Grundsatz 312-906</a> und EN 365: 1&nbsp;Kennzeichnung &amp; Etikett · 2&nbsp;Ablegereife &amp; Gebrauchsdauer · 3&nbsp;Gurtband &amp; Bandmaterial · 4&nbsp;Nähte · 5&nbsp;Seil &amp; Kernmantel · 6&nbsp;Metallbeschläge · 7&nbsp;Karabiner &amp; Verbindungselemente · 8&nbsp;Falldämpfer &amp; Sturzindikator · 9&nbsp;Höhensicherungsgerät (HSG) · 10&nbsp;Einstell- &amp; Verschlusselemente · 11&nbsp;Kunststoffteile &amp; Helm · 12&nbsp;Herstellerinformation &amp; Historie. i.&nbsp;O. = in Ordnung.</p>
         <div class="unter">
           <div>Datum, Unterschrift der sachkundigen Person</div>
           <div>Gesehen: Datum, Unterschrift Unternehmer / Verantwortliche/r</div>
         </div>
-        <p class="fuss">Erstellt mit dem kostenlosen Prüfprotokoll von GurtDex (gurtdex.dexware.app). Alle Angaben wurden von Hand eingetragen. Ersetzt nicht die Prüfung durch eine sachkundige Person. Vorlage zur Dokumentation – keine Behörden-App, keine Rechtsberatung; maßgeblich sind Gefährdungsbeurteilung und Herstellerangaben.</p>
+        <p class="fuss">Erstellt mit <a href="https://play.google.com/store/apps/details?id=com.gurtdex.app&amp;referrer=utm_source%3Dgurtdex-pdf%26utm_medium%3Dpdf%26utm_campaign%3Dauffanggurt-pruefprotokoll-online">GurtDex – Auffanggurt-Prüfung per App dokumentieren</a> (<a href="https://gurtdex.dexware.app/">gurtdex.dexware.app</a>). Alle Angaben wurden von Hand eingetragen. Ersetzt nicht die Prüfung durch eine sachkundige Person. Privates Angebot von Dexware – keine Behörden-Vorlage, keine Rechtsberatung; maßgeblich sind Gefährdungsbeurteilung und Herstellerangaben.</p>
       </div>
 
       <div class="pt-box">
@@ -496,15 +513,15 @@
         </details>
         <details>
           <summary>Was muss im Prüfprotokoll eines Auffanggurts stehen?</summary>
-          <p>Nach dem Muster in Anhang 3 der DGUV Regel 112-198 je Prüfung: Datum, Grund der Prüfung, festgestellte Schäden und Instandsetzungen, Name und Unterschrift der sachkundigen Person und das Datum der nächsten Überprüfung. Dazu einmalig je Artikel unter anderem Typ, Seriennummer, Hersteller und Herstellungsjahr. Mehr im <a href="ratgeber-auffanggurt-pruefkarte.html">Ratgeber Prüfkarte</a>.</p>
+          <p>Nach dem Muster in Anhang 3 der <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-regeln/1013/benutzung-von-persoenlichen-schutzausruestungen-gegen-absturz" target="_blank" rel="noopener">DGUV Regel 112-198</a> je Prüfung: Datum, Grund der Prüfung, festgestellte Schäden und Instandsetzungen, Name und Unterschrift der sachkundigen Person und das Datum der nächsten Überprüfung. Dazu einmalig je Artikel unter anderem Typ, Seriennummer, Hersteller und Herstellungsjahr. Mehr im <a href="ratgeber-auffanggurt-pruefkarte.html">Ratgeber Prüfkarte</a>.</p>
         </details>
         <details>
           <summary>Wie oft muss PSA gegen Absturz geprüft werden?</summary>
-          <p>Vor jeder Benutzung durch Sichtprüfung der Benutzer. Für die Prüfung durch eine sachkundige Person gilt: Frist laut Gefährdungsbeurteilung; die DGUV Regel 112-198 nennt nach Bedarf, mindestens jedoch alle 12 Monate. In Österreich gilt §&nbsp;14 PSA-V: mindestens jährlich, Ergebnis im Prüfbefund.</p>
+          <p>Vor jeder Benutzung durch Sichtprüfung der Benutzer. Für die Prüfung durch eine sachkundige Person gilt: Frist laut Gefährdungsbeurteilung; die <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-regeln/1013/benutzung-von-persoenlichen-schutzausruestungen-gegen-absturz" target="_blank" rel="noopener">DGUV Regel 112-198</a> nennt nach Bedarf, mindestens jedoch alle 12 Monate. In Österreich gilt <a class="pt-q" href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=20008821&amp;Paragraf=14" target="_blank" rel="noopener">§&nbsp;14 PSA-V</a>: mindestens jährlich, Ergebnis im Prüfbefund.</p>
         </details>
         <details>
           <summary>Ersetzt das Werkzeug die Prüfung durch die sachkundige Person?</summary>
-          <p>Nein. Prüfen und beurteilen muss eine sachkundige Person für PSA gegen Absturz; Ausbildung und Befähigungsnachweis beschreibt der DGUV Grundsatz 312-906. Manche Höhensicherungsgeräte darf nur der Hersteller oder eine von ihm geschulte Person warten. Das Werkzeug hält nur fest, was festgestellt wurde.</p>
+          <p>Nein. Prüfen und beurteilen muss eine sachkundige Person für PSA gegen Absturz; Ausbildung und Befähigungsnachweis beschreibt der <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-grundsaetze/33/grundlagen-zur-qualifizierung-von-personen-fuer-die-sachkundige-ueberpruefung-und-beurteilung-von-persoe" target="_blank" rel="noopener">DGUV Grundsatz 312-906</a>. Manche Höhensicherungsgeräte darf nur der Hersteller oder eine von ihm geschulte Person warten. Das Werkzeug hält nur fest, was festgestellt wurde.</p>
         </details>
         <details>
           <summary>Wo werden meine Einträge gespeichert?</summary>
@@ -526,7 +543,22 @@
         <a class="pt-btn" href="https://play.google.com/store/apps/details?id=com.gurtdex.app&amp;referrer=utm_source%3Dgurtdex-ratgeber%26utm_medium%3Dweb%26utm_campaign%3Dauffanggurt-pruefprotokoll-online">GurtDex im Play Store →</a>
       </div>
 
-      <p class="pt-hinweis"><strong>Vorlage zur Dokumentation – keine Behörden-App, keine Rechtsberatung; maßgeblich sind Gefährdungsbeurteilung und Herstellerangaben.</strong><br />Hinweis: Dieses Werkzeug und die Informationen sind allgemein gehalten. Sie ersetzen weder die Prüfung durch eine sachkundige Person noch eine Rechtsberatung. Maßgeblich sind DGUV Regel 112-198, DIN EN 365, die Angaben des Herstellers und die Gefährdungsbeurteilung.</p>
+      <section class="pt-quellen" id="quellen" aria-labelledby="h-quellen">
+        <h2 id="h-quellen">Regelwerke und offizielle Quellen</h2>
+        <p>Die genannten Vorschriften im Original, bei der amtlichen oder herausgebenden Stelle. Diese Seite ist ein privates Angebot von Dexware – keine Behörden-Seite, keine Rechtsberatung.</p>
+        <ul>
+          <li><span class="pt-cc" title="Deutschland">DE</span><span><a href="https://publikationen.dguv.de/regelwerk/dguv-regeln/1013/benutzung-von-persoenlichen-schutzausruestungen-gegen-absturz" target="_blank" rel="noopener">DGUV Regel 112-198 „Benutzung von persönlichen Schutzausrüstungen gegen Absturz“</a><small>publikationen.dguv.de</small></span></li>
+          <li><span class="pt-cc" title="Deutschland">DE</span><span><a href="https://publikationen.dguv.de/regelwerk/dguv-grundsaetze/33/grundlagen-zur-qualifizierung-von-personen-fuer-die-sachkundige-ueberpruefung-und-beurteilung-von-persoe" target="_blank" rel="noopener">DGUV Grundsatz 312-906 (Qualifizierung der Sachkundigen für PSA gegen Absturz)</a><small>publikationen.dguv.de</small></span></li>
+          <li><span class="pt-cc" title="Deutschland">DE</span><span><a href="https://www.gesetze-im-internet.de/psa-bv/" target="_blank" rel="noopener">PSA-Benutzungsverordnung (PSA-BV)</a><small>gesetze-im-internet.de</small></span></li>
+          <li><span class="pt-cc" title="Deutschland">DE</span><span><a href="https://www.gesetze-im-internet.de/betrsichv_2015/__14.html" target="_blank" rel="noopener">Betriebssicherheitsverordnung § 14 (Prüfung von Arbeitsmitteln)</a><small>gesetze-im-internet.de</small></span></li>
+          <li><span class="pt-cc" title="Österreich">AT</span><span><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=20008821&amp;Paragraf=14" target="_blank" rel="noopener">Verordnung Persönliche Schutzausrüstung (PSA-V) § 14</a><small>Rechtsinformationssystem des Bundes (ris.bka.gv.at)</small></span></li>
+          <li><span class="pt-cc" title="Schweiz">CH</span><span><a href="https://www.fedlex.admin.ch/eli/cc/1983/1968_1968_1968/de" target="_blank" rel="noopener">Verordnung über die Unfallverhütung (VUV)</a><small>Bundesrecht der Schweiz (fedlex.admin.ch)</small></span></li>
+          <li><span class="pt-cc" title="Schweiz">CH</span><span><a href="https://www.fedlex.admin.ch/eli/cc/2021/384/de" target="_blank" rel="noopener">Bauarbeitenverordnung (BauAV)</a><small>Bundesrecht der Schweiz (fedlex.admin.ch)</small></span></li>
+        </ul>
+        <p class="pt-q-norm">Normen wie DIN EN 365, EN 361 oder EN 362 sind nicht frei abrufbar und deshalb nicht verlinkt.</p>
+      </section>
+
+      <p class="pt-hinweis"><strong>Privates Angebot von Dexware – keine Behörden-Seite, keine Rechtsberatung.</strong> Keine Verbindung zu DGUV, Berufsgenossenschaften, AUVA, Arbeitsinspektion, SUVA oder Behörden. Das Werkzeug ist eine Vorlage zur Dokumentation; maßgeblich sind Gefährdungsbeurteilung und Herstellerangaben.<br />Hinweis: Dieses Werkzeug und die Informationen sind allgemein gehalten. Sie ersetzen weder die Prüfung durch eine sachkundige Person noch eine Rechtsberatung. Maßgeblich sind <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-regeln/1013/benutzung-von-persoenlichen-schutzausruestungen-gegen-absturz" target="_blank" rel="noopener">DGUV Regel 112-198</a>, DIN EN 365, die Angaben des Herstellers und die Gefährdungsbeurteilung.</p>
     </main>
 
   <div class="foot">
@@ -695,7 +727,7 @@
         var id = b.getAttribute('data-weg'), i = -1;
         stand.eintraege.forEach(function (e, j) { if (e.id === id) i = j; });
         if (i < 0) return;
-        zuletzt = stand.eintraege.splice(i, 1);
+        zuletzt = stand.eintraege.splice(i, 1); zuletztAlles = null;
         sichern(); zeichnen();
         aMeld.className = 'pt-meld';
         aMeld.innerHTML = 'Eintrag gelöscht. <button type="button" id="a-undo">Rückgängig</button>';
@@ -703,29 +735,42 @@
         zuletztTimer = setTimeout(function () { zuletzt = null; aMeld.textContent = ''; }, 8000);
       });
       aMeld.addEventListener('click', function (ev) {
-        if (!ev.target || ev.target.id !== 'a-undo' || !zuletzt) return;
-        stand.eintraege = stand.eintraege.concat(zuletzt); zuletzt = null;
+        if (!ev.target || ev.target.id !== 'a-undo') return;
+        if (zuletztAlles) { stand = zuletztAlles; zuletztAlles = null; zuletzt = null; formularAusStand(); }
+        else if (zuletzt) { stand.eintraege = stand.eintraege.concat(zuletzt); zuletzt = null; }
+        else return;
         sichern(); zeichnen(); melden(aMeld, 'Wiederhergestellt.', 'ok');
       });
 
-      // Alle löschen: zweimal tippen (kein Browser-Dialog)
-      var leeren = $('a-leeren'), scharfTimer = null;
+      // Alles löschen: zweimal tippen (kein Browser-Dialog). Entfernt Einträge, Kopfdaten und gemerkten Namen/Art
+      // vom Gerät (localStorage-Schlüssel weg); „Rückgängig“ stellt alles wieder her (15.12.2026).
+      var leeren = $('a-leeren'), scharfTimer = null, zuletztAlles = null;
+      function formularAusStand() {
+        Array.prototype.forEach.call(document.querySelectorAll('#t-kopf [data-k]'), function (el) { el.value = txt(stand.kopf[el.getAttribute('data-k')]); });
+        $('e-name').value = txt(stand.name); $('e-art').value = txt(stand.art);
+      }
+      function etwasGespeichert() {
+        return stand.eintraege.length > 0 || !!stand.name || !!stand.art || Object.keys(stand.kopf).some(function (k) { return txt(stand.kopf[k]).trim() !== ''; });
+      }
+      function leerenZurueck() { leeren.classList.remove('scharf'); leeren.textContent = 'Alles löschen'; }
       leeren.addEventListener('click', function () {
-        if (!stand.eintraege.length) { melden(aMeld, 'Es gibt noch keine Einträge.', ''); return; }
+        if (!etwasGespeichert()) { melden(aMeld, 'Auf diesem Gerät ist nichts gespeichert.', ''); return; }
         if (!leeren.classList.contains('scharf')) {
-          leeren.classList.add('scharf'); leeren.textContent = 'Wirklich alle ' + stand.eintraege.length + ' löschen?';
+          var n = stand.eintraege.length;
+          leeren.classList.add('scharf'); leeren.textContent = n ? 'Wirklich alles löschen (' + n + (n === 1 ? ' Eintrag' : ' Einträge') + ')?' : 'Wirklich alles löschen?';
           clearTimeout(scharfTimer);
-          scharfTimer = setTimeout(function () { leeren.classList.remove('scharf'); leeren.textContent = 'Alle Einträge löschen'; }, 5000);
+          scharfTimer = setTimeout(leerenZurueck, 5000);
           return;
         }
         clearTimeout(scharfTimer);
-        zuletzt = stand.eintraege; stand.eintraege = [];
-        leeren.classList.remove('scharf'); leeren.textContent = 'Alle Einträge löschen';
-        sichern(); zeichnen();
+        zuletztAlles = stand; zuletzt = null;
+        stand = { kopf: {}, eintraege: [], name: '', art: '' };
+        try { window.localStorage.removeItem(C.key); } catch (e) { /* Speicher gesperrt: es liegt nichts */ }
+        leerenZurueck(); formularAusStand(); zeichnen();
         aMeld.className = 'pt-meld';
-        aMeld.innerHTML = 'Alle Einträge gelöscht. <button type="button" id="a-undo">Rückgängig</button>';
+        aMeld.innerHTML = 'Alles auf diesem Gerät gelöscht. <button type="button" id="a-undo">Rückgängig</button>';
         clearTimeout(zuletztTimer);
-        zuletztTimer = setTimeout(function () { zuletzt = null; aMeld.textContent = ''; }, 10000);
+        zuletztTimer = setTimeout(function () { zuletztAlles = null; aMeld.textContent = ''; }, 10000);
       });
 
       // PDF / Drucken: Dateiname über den Seitentitel
