@@ -50,6 +50,7 @@ Für Gerüstbau, Dachdecker, Zimmerer, Industriekletterer, SiFa und Bauhöfe.
 - Sehe ich die Ablegereife auch am Rechner? Ja. Über das Dexware-Dashboard hast du Standorte, Prüfungen, Ablegereife und Prüfberichte auch im Browser.
 - Kann die ganze Kolonne mitprüfen? Ja. Wer per Betriebscode beitritt, dokumentiert unter deinem Betrieb, und jede Prüfung trägt den Namen dessen, der geprüft hat. Pro deckt bis zu 20 Leute ab, größere Betriebe nehmen Team oder Team XL.
 - Was zählt alles zur PSA gegen Absturz? Auffanggurte (EN 361) und Haltegurte (EN 358), Verbindungsmittel und Falldämpfer, Höhensicherungsgeräte, mitlaufende Auffanggeräte, Karabiner und Anschlageinrichtungen, dazu Abseil- und Rettungsgeräte.
+- In welchen Sprachen gibt es GurtDex? In 14 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch. Jeder im Team stellt sie an seinem Handy unter „Mehr“ → „Sprache“ ein. Der Prüfbericht bleibt bei einem Betrieb in Deutschland auf Deutsch, auch wenn ein Prüfer die App auf Polnisch benutzt. Was du selbst einträgst, übersetzt die App nicht.
 - Alle Antworten: https://gurtdex.dexware.app/#faq
 
 ## Seiten
